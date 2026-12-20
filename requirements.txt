@@ -1,0 +1,8 @@
+# Probado con Python 3.12
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.11.2
+gymnasium==1.4.0
+joblib==1.6.0
+notebook>=7
+nbconvert>=7
